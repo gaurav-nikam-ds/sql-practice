@@ -5,6 +5,19 @@ SQL scripts I wrote while learning to answer real business questions with data. 
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![SQL](https://img.shields.io/badge/SQL-Analysis-informational?style=flat-square)](#)
 
+## Reviewer decision brief
+
+| Business question | SQL evidence |
+|---|---|
+| How much are we selling? | Total revenue and average order value. |
+| Who returns to purchase? | Repeat customer and high-value order segments. |
+| Which operations need review? | Payment patterns, cancellation rate, return rate. |
+
+**Review path:** [Business questions](ecommerce-sales-analysis/insights/business_questions.md) → [SQL scripts](ecommerce-sales-analysis/sql/) → [Documented insights](ecommerce-sales-analysis/insights/business_insights.md).
+
+**Limitations:** This is a learning project with three tables, not a live e-commerce system. Confirm the order grain, denominator and status definitions before applying metrics to business reporting.
+
+
 ## What is inside
 
 | Folder / file | What it covers |
@@ -27,3 +40,7 @@ SQL scripts I wrote while learning to answer real business questions with data. 
 ## Author
 
 Gaurav Nikam | [LinkedIn](https://www.linkedin.com/in/gaurav-nikam-ds) | [Portfolio](https://gauravnikam.vercel.app)
+
+---
+
+[Author profile](https://github.com/gaurav-nikam-ds)
